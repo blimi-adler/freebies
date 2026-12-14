@@ -867,6 +867,17 @@
   .status-pill.notstarted { background: var(--bg4); color: var(--text2); }
   .team-progress { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; margin: -8px 0 20px; }
   .hint { font-size: 14px; color: var(--text2); line-height: 1.5; }
+  .print-hint {
+    margin: 12px 0 0;
+    padding: 12px 14px;
+    background: #fff;
+    border: 1px solid var(--text);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
   .action-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .add-person-row { display: flex; gap: 8px; margin-top: 12px; }
   .add-person-row input { flex: 1; min-width: 0; }
@@ -1003,7 +1014,7 @@
 
     .card {
       background: #FFFFFF !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 8pt !important;
       box-shadow: none !important;
       padding: 12pt 14pt !important;
@@ -1025,7 +1036,7 @@
     }
     .score-tile {
       background: #FFFFFF !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 6pt !important;
       box-shadow: none !important;
       padding: 8pt !important;
@@ -1039,7 +1050,7 @@
     /* Eval tables */
     .eval-block {
       background: #FFFFFF !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 6pt !important;
       box-shadow: none !important;
       margin-bottom: 8pt !important;
@@ -1051,9 +1062,9 @@
     }
     .eval-block-head h3 { font-size: 10pt !important; color: #292D30 !important; }
     .eval-block-head .icon { display: none !important; }
-    .col-labels { background: #F6F1E8 !important; padding: 5pt 12pt !important; }
+    .col-labels { background: #FFFFFF !important; padding: 5pt 12pt !important; }
     .col-labels span { font-size: 7.5pt !important; color: #6B6560 !important; }
-    .eval-row { padding: 7pt 12pt !important; border-bottom: 0.5pt solid #E3D9CA !important; }
+    .eval-row { padding: 7pt 12pt !important; border-bottom: 0.5pt solid #E4E4E4 !important; }
     .q-text { font-size: 9pt !important; color: #292D30 !important; }
     .radio-cell { display: flex !important; justify-content: center !important; }
 
@@ -1063,7 +1074,7 @@
     /* GWC */
     .gwc-item {
       background: #FFFFFF !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 6pt !important;
       box-shadow: none !important;
       padding: 10pt 12pt !important;
@@ -1077,14 +1088,14 @@
     .toggle-btn {
       display: inline-block !important;
       padding: 3pt 10pt !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 999px !important;
       font-size: 8pt !important;
       color: #6B6560 !important;
       background: #FFFFFF !important;
     }
     .toggle-btn.yes { background: #E6EFE7 !important; border-color: #2E6B4E !important; color: #2E6B4E !important; }
-    .toggle-btn.no { background: #F4E4E1 !important; border-color: #A33A32 !important; color: #A33A32 !important; }
+    .toggle-btn.no { background: #F7F7F7 !important; border-color: #A33A32 !important; color: #A33A32 !important; }
 
     /* Verdict */
     .verdict {
@@ -1094,8 +1105,8 @@
       page-break-inside: avoid;
     }
     .verdict.strong { background: #E6EFE7 !important; border: 0.5pt solid #2E6B4E !important; }
-    .verdict.improve { background: #F5EAD6 !important; border: 0.5pt solid #8F5E17 !important; }
-    .verdict.risk { background: #F4E4E1 !important; border: 0.5pt solid #A33A32 !important; }
+    .verdict.improve { background: #F4F4F4 !important; border: 0.5pt solid #8F5E17 !important; }
+    .verdict.risk { background: #F7F7F7 !important; border: 0.5pt solid #A33A32 !important; }
     .verdict h3 { font-size: 12pt !important; }
     .verdict.strong h3 { color: #2E6B4E !important; }
     .verdict.improve h3 { color: #8F5E17 !important; }
@@ -1104,13 +1115,13 @@
 
     /* Pay */
     .metrics-row { display: grid !important; grid-template-columns: repeat(3,1fr) !important; gap: 6pt !important; }
-    .metric-tile { background: #F6F1E8 !important; border-radius: 4pt !important; padding: 8pt !important; }
+    .metric-tile { background: #FFFFFF !important; border-radius: 4pt !important; padding: 8pt !important; }
     .metric-tile .ml { font-size: 8pt !important; color: #6B6560 !important; }
     .metric-tile .mv { font-size: 11pt !important; color: #292D30 !important; }
     .pay-result { border-radius: 6pt !important; padding: 8pt 12pt !important; margin-top: 6pt !important; }
     .pay-result.good { background: #E6EFE7 !important; border: 0.5pt solid #2E6B4E !important; }
-    .pay-result.warn { background: #F5EAD6 !important; border: 0.5pt solid #8F5E17 !important; }
-    .pay-result.bad { background: #F4E4E1 !important; border: 0.5pt solid #A33A32 !important; }
+    .pay-result.warn { background: #F4F4F4 !important; border: 0.5pt solid #8F5E17 !important; }
+    .pay-result.bad { background: #F7F7F7 !important; border: 0.5pt solid #A33A32 !important; }
     .pay-result h4 { font-size: 9pt !important; }
     .pay-result.good h4 { color: #2E6B4E !important; }
     .pay-result.warn h4 { color: #8F5E17 !important; }
@@ -1128,7 +1139,7 @@
       font-size: 10pt;
       color: #292D30;
       padding: 4pt 0;
-      border-bottom: 0.5pt solid #E3D9CA;
+      border-bottom: 0.5pt solid #E4E4E4;
       min-height: 14pt;
       line-height: 1.5;
     }
@@ -1137,7 +1148,7 @@
     .analysis-result {
       display: block !important;
       background: #FFFFFF !important;
-      border: 0.5pt solid #DDD5C6 !important;
+      border: 0.5pt solid #E4E4E4 !important;
       border-radius: 6pt !important;
       box-shadow: none !important;
       padding: 12pt 14pt !important;
@@ -1152,7 +1163,7 @@
       display: flex !important;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1pt solid #E3D9CA;
+      border-bottom: 1pt solid #E4E4E4;
       padding-bottom: 8pt;
       margin-bottom: 16pt;
     }
@@ -1162,13 +1173,63 @@
     /* Page breaks between steps */
     #s1, #s2, #s3, #s4 { page-break-before: always; }
 
-    .section-print-divider { display: block !important; border: none; border-top: 0.5pt solid #E3D9CA; margin: 10pt 0; }
+    .section-print-divider { display: block !important; border: none; border-top: 0.5pt solid #E4E4E4; margin: 10pt 0; }
   }
 
   /* Hide print-only elements on screen */
   .print-header { display: none; }
   .section-print-divider { display: none; }
   .pdf-val { display: none; }
+  #evalPrint { display: none; }
+  #copyPreview { background: #fff; color: #292D30; border: 1px solid #E4E4E4; border-radius: 12px; padding: 20px; margin-top: 12px; }
+  #copyPreview:empty { display: none; }
+  #copyPreview h1 { font-size: 28px; font-weight: 500; margin: 0 0 8px; }
+  #copyPreview h2 { font-size: 16px; margin: 16px 0 6px; }
+  #copyPreview table { width: 100%; border-collapse: collapse; }
+  #copyPreview td, #copyPreview th { text-align: left; vertical-align: top; padding: 4px 6px; border-bottom: 1px solid #E4E4E4; }
+  @media print {
+    .sc-sticky, .sc-bar, .sc-sub, .sc-brand, .site-header, #teamBar, #progressWrap, .main { display: none !important; }
+    #evalPrint {
+      display: block !important;
+      background: #fff !important;
+      color: #292D30;
+      font-family: 'DM Sans', Arial, sans-serif;
+      font-size: 11pt;
+      line-height: 1.45;
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+    #evalPrint .prose, #evalPrint li, #evalPrint p, #evalPrint td.note { overflow-wrap: anywhere; }
+    #evalPrint th, #evalPrint td.role { overflow-wrap: normal; word-break: normal; }
+    #evalPrint .prose { white-space: pre-wrap; margin: 0 0 8px; }
+    #evalPrint h1 { font-size: 22pt; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 4px; }
+    #evalPrint h2 {
+      font-size: 13pt; font-weight: 600; text-align: left; margin: 12px 0 6px; padding: 0;
+      break-after: avoid; page-break-after: avoid;
+    }
+    #evalPrint .block, #evalPrint ul, #evalPrint ol, #evalPrint .siggrid, #evalPrint .block table {
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    #evalPrint p, #evalPrint li { margin: 0 0 6px; }
+    #evalPrint ul { margin: 0 0 8px 1.1em; }
+    #evalPrint table { width: 100%; border-collapse: collapse; margin: 0 0 8px; }
+    #evalPrint tr { break-inside: avoid; page-break-inside: avoid; }
+    #evalPrint th, #evalPrint td { text-align: left; vertical-align: top; padding: 4px 6px; border-bottom: 1px solid #E4E4E4; }
+    #evalPrint th { font-size: 8pt; letter-spacing: 0.04em; text-transform: uppercase; color: #6B6560; font-weight: 600; }
+    #evalPrint table.team th.role, #evalPrint table.team td.role { width: 22%; min-width: 8.5em; white-space: nowrap; }
+    #evalPrint .letter { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-bottom: 1px solid #292D30; padding-bottom: 8px; margin: 0 0 14px; }
+    #evalPrint .letter img { display: block; height: 48px; width: auto; max-width: 220px; object-fit: contain; }
+    #evalPrint .letter strong { display: block; font-size: 16px; }
+    #evalPrint .meta { color: #6B6560; font-size: 10pt; }
+    #evalPrint .siggrid { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 18px 28px; margin-top: 8px; }
+    #evalPrint .siggrid .full { grid-column: 1 / -1; }
+    #evalPrint .siggrid span { display: block; margin-top: 4px; font-size: 8pt; letter-spacing: 0.06em; text-transform: uppercase; color: #6B6560; }
+    #evalPrint .line {
+      border-bottom: 1px solid #292D30; min-height: 26px; padding: 0 2px 2px;
+      display: flex; align-items: flex-end; font-size: 12pt; line-height: 1.2;
+    }
+  }
 </style>
 </head>
 <body>
@@ -1382,10 +1443,10 @@
     <p class="screen-sub">Three options per question. No nuance. Pick the one that's most true.</p>
 
     <div class="score-strip">
-      <div class="score-tile"><div class="st-label">Core values</div><div class="st-val" id="sc-cv">—</div></div>
-      <div class="score-tile"><div class="st-label">Performance</div><div class="st-val" id="sc-pf">—</div></div>
-      <div class="score-tile"><div class="st-label">Role-specific</div><div class="st-val" id="sc-rs">—</div></div>
-      <div class="score-tile"><div class="st-label">Overall</div><div class="st-val" id="sc-ov">—</div></div>
+      <div class="score-tile"><div class="st-label">Core values</div><div class="st-val" id="sc-cv">n/a</div></div>
+      <div class="score-tile"><div class="st-label">Performance</div><div class="st-val" id="sc-pf">n/a</div></div>
+      <div class="score-tile"><div class="st-label">Role-specific</div><div class="st-val" id="sc-rs">n/a</div></div>
+      <div class="score-tile"><div class="st-label">Overall</div><div class="st-val" id="sc-ov">n/a</div></div>
     </div>
 
     <!-- Core Values -->
@@ -1393,7 +1454,7 @@
       <div class="eval-block-head">
         <div class="icon">♡</div>
         <h3>Core value questions</h3>
-        <span class="cat-score" id="cs-cv">—</span>
+        <span class="cat-score" id="cs-cv">n/a</span>
       </div>
       <div class="col-labels">
         <span>Question</span>
@@ -1409,7 +1470,7 @@
       <div class="eval-block-head">
         <div class="icon">◈</div>
         <h3>Basic performance</h3>
-        <span class="cat-score" id="cs-pf">—</span>
+        <span class="cat-score" id="cs-pf">n/a</span>
       </div>
       <div class="col-labels">
         <span>Question</span>
@@ -1424,7 +1485,7 @@
       <div class="eval-block-head">
         <div class="icon">◎</div>
         <h3>Role-specific questions</h3>
-        <span class="cat-score" id="cs-rs">—</span>
+        <span class="cat-score" id="cs-rs">n/a</span>
       </div>
       <div class="col-labels">
         <span>Question</span>
@@ -1523,9 +1584,9 @@
         <div class="field"><label>Weeks / year</label><input type="number" id="weeksYear" value="52" oninput="calcPay()"></div>
       </div>
       <div class="metrics-row" id="payBreakdown" style="display:none">
-        <div class="metric-tile"><div class="ml">Annual</div><div class="mv" id="annualAmt">—</div></div>
-        <div class="metric-tile"><div class="ml">Monthly</div><div class="mv" id="monthlyAmt">—</div></div>
-        <div class="metric-tile"><div class="ml">Weekly</div><div class="mv" id="weeklyAmt">—</div></div>
+        <div class="metric-tile"><div class="ml">Annual</div><div class="mv" id="annualAmt">n/a</div></div>
+        <div class="metric-tile"><div class="ml">Monthly</div><div class="mv" id="monthlyAmt">n/a</div></div>
+        <div class="metric-tile"><div class="ml">Weekly</div><div class="mv" id="weeklyAmt">n/a</div></div>
       </div>
     </div>
 
@@ -1575,11 +1636,13 @@
 
     <div class="card">
       <div class="card-title">Feedback</div>
-      <div class="feedback-pair">
-        <div class="field"><label>General feedback</label><textarea id="fbGeneral" placeholder="Overall impression: what stands out most?"></textarea></div>
-        <div class="field"><label>Positive feedback</label><textarea id="fbPositive" placeholder="What are they doing well? Be specific."></textarea></div>
+      <div class="field"><label for="fbShared">Shared with the employee</label><textarea id="fbShared" placeholder="What you will read to them, in words you would say out loud."></textarea><p class="hint">This is shared as written. It prints on the employee copy.</p></div>
+      <div class="field" style="margin-top:12px"><label for="fbPrivate">Private manager notes</label><textarea id="fbPrivate" placeholder="Coaching, HR notes, what you will not say in the meeting."></textarea><p class="hint">Only on the manager copy. The employee does not see this.</p></div>
+      <div class="feedback-pair" style="margin-top:12px">
+        <div class="field"><label>General feedback</label><textarea id="fbGeneral" placeholder="Overall impression: what stands out most?"></textarea><p class="hint">Manager copy only. This does not print for the employee.</p></div>
+        <div class="field"><label>Positive feedback</label><textarea id="fbPositive" placeholder="What are they doing well? Be specific."></textarea><p class="hint">Manager copy only. This does not print for the employee.</p></div>
       </div>
-      <div class="field"><label>Areas for improvement</label><textarea id="fbImprove" placeholder="Where are the gaps? What specifically needs to change?"></textarea></div>
+      <div class="field"><label>Areas for improvement</label><textarea id="fbImprove" placeholder="Where are the gaps? What specifically needs to change?"></textarea><p class="hint">Manager copy only. This does not print for the employee.</p></div>
       <div class="field" style="margin-top:12px"><label>Communication or structure changes</label><textarea id="fbComms" placeholder="Changes to check-ins, reporting, or meeting cadence?"></textarea></div>
     </div>
 
@@ -1604,14 +1667,35 @@
       </div>
     </div>
 
+    <div class="card" id="signCard">
+      <div class="card-title">Sign-off</div>
+      <p class="hint">This prints with the review. Signature lines are for the paper copy.</p>
+      <div class="field-group col2">
+        <div class="field"><label for="signEmployee">Employee name</label><input id="signEmployee" type="text" placeholder="Name on the signature page"></div>
+        <div class="field"><label for="signDate">Date</label><input id="signDate" type="date"></div>
+      </div>
+      <div class="field"><label for="signEmpComments">Employee comments, optional</label><textarea id="signEmpComments" placeholder="Anything the employee wants on the record."></textarea></div>
+      <div class="field"><label for="signManager">Manager name</label><input id="signManager" type="text" placeholder="Name on the manager line"></div>
+    </div>
+
     <div class="btn-row">
       <button class="btn-secondary" onclick="goTo(3)">&larr; Back</button>
       <div class="spacer"></div>
-      <button class="btn-secondary" onclick="exportPDF()" id="pdfBtn" style="display:flex;align-items:center;gap:7px">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
-        Export PDF
-      </button>
+      <button type="button" class="btn-secondary" onclick="showCopyPreview('employee')">Preview</button>
+      <button type="button" class="btn-secondary" onclick="printReport('employee')">Print employee copy</button>
+      <button type="button" class="btn-secondary" id="pdfBtn" onclick="printReport('manager')">Print manager copy</button>
+      <button type="button" class="btn-secondary" onclick="printReport('team')">Print team summary</button>
       <button class="btn-primary" onclick="runAnalysis()">Get AI analysis &rarr;</button>
+    </div>
+    <p class="print-hint">In the print dialog, untick Headers and footers.</p>
+    <div class="card" id="copyPreviewCard">
+      <div class="card-title">Preview</div>
+      <div class="btn-row">
+        <button type="button" class="btn-secondary" onclick="showCopyPreview('employee')">Employee copy</button>
+        <button type="button" class="btn-secondary" onclick="showCopyPreview('manager')">Manager copy</button>
+        <button type="button" class="btn-secondary" onclick="showCopyPreview('team')">Team summary</button>
+      </div>
+      <div id="copyPreview"></div>
     </div>
 
     <div class="analysis-loading" id="analysisLoading">
@@ -1622,9 +1706,9 @@
       <h3>Analysis</h3>
       <div class="analysis-body" id="analysisBody"></div>
       <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);display:flex;gap:10px;justify-content:flex-end" id="postAnalysisActions">
-        <button class="btn-secondary" onclick="exportPDF()" style="display:flex;align-items:center;gap:8px;font-size:14px">
+        <button class="btn-secondary" onclick="printReport('manager')" style="display:flex;align-items:center;gap:8px;font-size:14px">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
-          Export full report as PDF
+          Print manager copy
         </button>
       </div>
     </div>
@@ -1668,7 +1752,7 @@
 
     <div class="card">
       <div class="card-title">Bring in a list of employees</div>
-      <p class="hint">Upload a spreadsheet, or paste names. Role and department are optional. The blank list opens in Excel or Google Sheets and includes two sample names — replace them with your people. Everyone you add joins this review.</p>
+      <p class="hint">Upload a spreadsheet, or paste names. Role and department are optional. The blank list opens in Excel or Google Sheets and includes two sample names. Replace them with your people. Everyone you add joins this review. A company file or an owner pack opens from the bar at the top.</p>
       <div class="action-row">
         <button type="button" class="btn-secondary" onclick="downloadEmployeeTemplate()">Download a blank list</button>
         <button type="button" class="btn-secondary" onclick="document.getElementById('employeeFile').click()">Upload CSV or Excel</button>
@@ -1688,9 +1772,11 @@
       <div class="card-title">Keep a copy</div>
       <p class="hint">The browser copy updates on its own. Download a file if you want this review on another computer, or to share it with someone you trust.</p>
       <div class="action-row">
+        <button type="button" class="btn-secondary" onclick="printReport('team')">Print team summary</button>
         <button type="button" class="btn-secondary" onclick="exportSessionFile()">Download this review</button>
         <button type="button" class="btn-secondary" onclick="document.getElementById('sessionFile').click()">Open a review file</button>
       </div>
+      <p class="print-hint">In the print dialog, untick Headers and footers.</p>
       <input class="file-input" id="sessionFile" type="file" accept="application/json,.json" onchange="onSessionFile(this)">
       <p class="hint" id="fileMsg" aria-live="polite"></p>
       <div class="action-row">
@@ -1705,7 +1791,32 @@
   </div>
 
 </div><!-- /main -->
+<div id="evalPrint"></div>
 
+<script src="structure-company.js?v=2026-12-04.4"></script>
+<script>
+(function () {
+  var need = "2026-12-04.4";
+  var lib = window.StructureCompany;
+  function older(have, want) {
+    var a = String(have || "").split(/[.-]/).map(function (n) { return parseInt(n, 10) || 0; });
+    var b = String(want || "").split(/[.-]/).map(function (n) { return parseInt(n, 10) || 0; });
+    var n = Math.max(a.length, b.length);
+    for (var i = 0; i < n; i++) {
+      var d = (a[i] || 0) - (b[i] || 0);
+      if (d) return d < 0;
+    }
+    return false;
+  }
+  if (!lib || typeof lib.datedFileName !== "function" || !lib.LIB || older(lib.LIB, need)) {
+    var note = document.createElement("p");
+    note.setAttribute("role", "alert");
+    note.textContent = "Please refresh the page (Ctrl+Shift+R) to finish updating.";
+    note.style.cssText = "margin:12px auto;max-width:720px;padding:12px 14px;background:#F3E4D4;color:#292D30;border-radius:12px;font:16px/1.4 DM Sans,Arial,sans-serif";
+    if (document.body) document.body.insertBefore(note, document.body.firstChild);
+  }
+})();
+</script>
 <script>
 var S = {
   gwc: {g:null, w:null, c:null},
@@ -1724,12 +1835,40 @@ var CV_QS = [
   'Does the employee manage their time and tasks consistently and effectively?',
   'Does the employee maintain a solutions-oriented attitude regardless of challenges?'
 ];
+var CV_YOU = [
+  'Do you take ownership of your responsibilities and fulfill them in a timely manner?',
+  'Do you communicate with team members clearly and professionally?',
+  'Do you manage your time and tasks consistently and effectively?',
+  'Do you keep a solutions-oriented attitude when the work is hard?'
+];
 var PF_QS = [
   'Does the employee have the technical skills and knowledge to perform their job effectively?',
   'Is the employee punctual and reliable for their work schedule?',
   'Does the employee accept constructive feedback and show a genuine interest in improving?',
   'Does the employee cooperate and work well with others?'
 ];
+var PF_YOU = [
+  'Do you have the technical skills and knowledge to do your job well?',
+  'Are you on time and reliable for your schedule?',
+  'Do you take feedback and work on getting better?',
+  'Do you work well with other people?'
+];
+var PLACEHOLDER_Q = 'Define responsibilities in Step 1 to generate role-specific questions.';
+
+function valueQuestions() {
+  return (S.values || []).map(function(v){ return String(v || '').trim(); }).filter(Boolean).map(function(v){
+    return 'Does the employee show ' + v + ' in how they work?';
+  });
+}
+
+function roleQuestions() {
+  var qs = getRows('respList').map(function(r){ return 'Does the employee consistently meet the responsibility: ' + r + '?'; });
+  (S.customQs || []).forEach(function(q){
+    var text = String(q || '').trim();
+    if (text && text !== PLACEHOLDER_Q) qs.push(text);
+  });
+  return qs;
+}
 
 function start() {
   var session = activeSession();
@@ -1814,16 +1953,41 @@ function renderTags(inputId, key) {
     t.innerHTML = esc(v) + '<button type="button" onclick="S.' + key + '.splice(' + i + ',1);renderTags(\'' + inputId + '\',\'' + key + '\');scheduleSave()">×</button>';
     area.insertBefore(t, inp);
   });
+  if (key === 'values' && !loading) buildEvalTables();
+}
+
+function ensureValueBlock() {
+  var block = document.getElementById('valBlock');
+  if (block) return block;
+  block = document.createElement('div');
+  block.className = 'eval-block';
+  block.id = 'valBlock';
+  block.innerHTML = '<div class="eval-block-head"><div class="icon">+</div><h3>Added company values</h3><span class="cat-score" id="cs-vv">n/a</span></div><div class="col-labels"><span>Question</span><span>Consistently meets</span><span>Inconsistently</span><span>Does not meet</span></div>';
+  var rs = document.getElementById('rsBlock');
+  rs.parentNode.insertBefore(block, rs);
+  return block;
 }
 
 function buildEvalTables() {
   buildBlock('cvBlock', 'cv', CV_QS);
   buildBlock('pfBlock', 'pf', PF_QS);
-  var resps = getRows('respList');
-  var rsQs = resps.map(function(r){return 'Does the employee consistently meet the responsibility: ' + r + '?';});
-  S.customQs.forEach(function(q){rsQs.push(q);});
-  if (!rsQs.length) rsQs = ['Define responsibilities in Step 1 to generate role-specific questions.'];
+  var valueQs = valueQuestions();
+  if (valueQs.length) {
+    ensureValueBlock();
+    buildBlock('valBlock', 'vv', valueQs);
+  } else {
+    var old = document.getElementById('valBlock');
+    if (old) old.remove();
+  }
+  var rsQs = roleQuestions();
   buildBlock('rsBlock', 'rs', rsQs);
+  if (!rsQs.length) {
+    var note = document.createElement('p');
+    note.className = 'hint no-print';
+    note.style.padding = '8px 12px 12px';
+    note.textContent = 'Add responsibilities in the role step to generate questions here. Nothing is scored until you do.';
+    document.getElementById('rsBlock').appendChild(note);
+  }
   updateEvalScores();
 }
 
@@ -1866,19 +2030,24 @@ function evalAvg(prefix, count) {
 }
 
 function scoreLabel(v) {
-  if (v === null) return {text:'—', cls:''};
+  if (v === null) return {text:'n/a', cls:''};
   if (v >= 1.6) return {text:'Strong', cls:'good'};
   if (v >= 0.8) return {text:'Mixed', cls:'warn'};
   return {text:'At risk', cls:'bad'};
 }
 
 function updateEvalScores() {
-  var rsCount = Math.max(getRows('respList').length + S.customQs.length, 1);
+  var rsCount = roleQuestions().length;
+  var vvCount = valueQuestions().length;
   var cv = evalAvg('cv', CV_QS.length);
   var pf = evalAvg('pf', PF_QS.length);
-  var rs = evalAvg('rs', rsCount);
-  var all = [cv, pf, rs].filter(function(x){return x !== null;});
+  var rs = rsCount ? evalAvg('rs', rsCount) : null;
+  var vv = vvCount ? evalAvg('vv', vvCount) : null;
+  var all = [cv, pf, rs, vv].filter(function(x){return x !== null;});
   var ov = all.length ? all.reduce(function(a,b){return a+b;},0) / all.length : null;
+  var gwcNo = [S.gwc.g, S.gwc.w, S.gwc.c].filter(function (x) { return String(x || '').toLowerCase() === 'no'; }).length;
+  if (gwcNo >= 2) ov = 0;
+  else if (gwcNo === 1 && ov !== null && ov >= 1.6) ov = 1;
 
   function apply(elId, v) {
     var l = scoreLabel(v);
@@ -1893,7 +2062,7 @@ function updateEvalScores() {
     var el = document.getElementById(elId);
     if(el) el.textContent = l.text;
   }
-  applyC('cs-cv', cv); applyC('cs-pf', pf); applyC('cs-rs', rs);
+  applyC('cs-cv', cv); applyC('cs-pf', pf); applyC('cs-rs', rs); applyC('cs-vv', vv);
 
   var vb = document.getElementById('evalVerdict');
   if (ov !== null) {
@@ -1932,20 +2101,41 @@ function renderGWCVerdict() {
   vd.innerHTML = '<div class="verdict ' + cls + '"><h3>' + yeses + '/3 · ' + msgs[yeses][0] + '</h3><p>' + msgs[yeses][1] + '</p></div>';
 }
 
+function payMath(type, cur, hrs, wks) {
+  cur = Number(cur);
+  if (!isFinite(cur) || cur < 0) cur = 0;
+  hrs = Number(hrs);
+  if (!(hrs > 0)) hrs = 40;
+  wks = Number(wks);
+  if (!(wks > 0)) wks = 52;
+  var hourly = /hour/i.test(String(type || ''));
+  var annual = hourly ? cur * hrs * wks : cur;
+  return {
+    hourlyRate: hourly ? cur : (hrs * wks ? annual / (hrs * wks) : 0),
+    weekly: hourly ? cur * hrs : annual / wks,
+    monthly: annual / 12,
+    annual: annual,
+    hours: hrs,
+    weeks: wks,
+    isHourly: hourly
+  };
+}
+
 function calcPay() {
   var type = document.getElementById('payType').value;
   var cur = parseFloat(document.getElementById('currentPay').value) || 0;
-  var hrs = parseFloat(document.getElementById('hoursWeek').value) || 40;
-  var wks = parseFloat(document.getElementById('weeksYear').value) || 52;
+  var hrs = parseFloat(document.getElementById('hoursWeek').value);
+  var wks = parseFloat(document.getElementById('weeksYear').value);
   var mktL = parseFloat(document.getElementById('mktLow').value) || 0;
   var mktH = parseFloat(document.getElementById('mktHigh').value) || 0;
   var raise = parseFloat(document.getElementById('raiseAmt').value) || 0;
+  var pay = payMath(type, cur, hrs, wks);
 
-  document.getElementById('hoursFields').style.display = type === 'hourly' ? 'grid' : 'none';
+  document.getElementById('hoursFields').style.display = pay.isHourly ? 'grid' : 'none';
 
-  var annual = type === 'salary' ? cur : cur * hrs * wks;
-  var monthly = annual / 12;
-  var weekly = annual / 52;
+  var annual = pay.annual;
+  var monthly = pay.monthly;
+  var weekly = pay.weekly;
 
   if (annual > 0) {
     document.getElementById('payBreakdown').style.display = 'grid';
@@ -1990,7 +2180,7 @@ function calcPay() {
       cls = 'warn'; guidance = 'Complete the evaluation scoring to get a pay recommendation tied to performance.';
     }
 
-    raiseEl.innerHTML = '<div class="pay-result ' + cls + '"><h4>' + pctIncrease + '% increase → $' + fmt(newAnnual) + '/yr</h4><p>' + guidance + (inRange ? ' New pay would be ' + (withinMarket ? 'within' : 'above') + ' market range ($' + fmt(mktL) + '–$' + fmt(mktH) + ').' : '') + '</p></div>';
+    raiseEl.innerHTML = '<div class="pay-result ' + cls + '"><h4>' + pctIncrease + '% increase → $' + fmt(newAnnual) + '/yr</h4><p>' + guidance + (inRange ? ' New pay would be ' + (withinMarket ? 'within' : 'above') + ' market range ($' + fmt(mktL) + ' to $' + fmt(mktH) + ').' : '') + '</p></div>';
   } else raiseEl.innerHTML = '';
 }
 
@@ -2028,20 +2218,20 @@ Role purpose: ${purpose}
 Responsibilities: ${resps}
 Values evaluated: ${vals}
 
-Evaluation scores — Core values: ${cvS}, Basic performance: ${pfS}, Role-specific: ${rsS}, Overall: ${ovS}
+Evaluation scores: Core values: ${cvS}, Basic performance: ${pfS}, Role-specific: ${rsS}, Overall: ${ovS}
 GWC: Get it = ${gwcG}, Want it = ${gwcW}, Capacity = ${gwcC}
 
-Compensation: Current = $${cur} (${payType}), Market range: $${mktL}–$${mktH}, Raise requested: ${raise ? '$' + raise : 'none'}
+Compensation: Current = $${cur} (${payType}), Market range: $${mktL} to $${mktH}, Raise requested: ${raise ? '$' + raise : 'none'}
 
-Feedback — General: ${fbG}. Positive: ${fbP}. Improvement areas: ${fbI}. Structure changes: ${fbC}
+Feedback: General: ${fbG}. Positive: ${fbP}. Improvement areas: ${fbI}. Structure changes: ${fbC}
 Quarterly goals: ${qGoals}
 Weekly metrics: ${metrics}
 
 Respond with:
-1. WHERE THIS PERSON STANDS — a 2-3 sentence honest summary
-2. ROOT CAUSE — is the gap in product (role clarity), process (no system), or people (will/skill/fit)?
-3. NEXT STEPS — 3-4 specific, actionable steps with a who and a when
-4. PAY DECISION — if a raise was requested, give a clear yes/no recommendation with one sentence of reasoning
+1. WHERE THIS PERSON STANDS: a 2-3 sentence honest summary
+2. ROOT CAUSE: is the gap in product (role clarity), process (no system), or people (will/skill/fit)?
+3. NEXT STEPS: 3-4 specific, actionable steps with a who and a when
+4. PAY DECISION: if a raise was requested, give a clear yes/no recommendation with one sentence of reasoning
 
 Be direct. No filler. No disclaimers. Write for a business owner who has limited time and needs clarity.`;
 
@@ -2075,91 +2265,258 @@ Be direct. No filler. No disclaimers. Write for a business owner who has limited
 
 function esc(s) { return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
-function exportPDF() {
-  persistNow();
-  // Inject printed values for form fields so they show in print
-  var fields = [
-    ['empName','Employee name'],['jobTitle','Job title'],['dept','Department'],
-    ['reportsTo','Reports to'],['startDate','Start date'],['reviewPeriod','Review period'],
-    ['evalDate','Evaluation date'],['rolePurpose','Role purpose'],
-    ['fbGeneral','General feedback'],['fbPositive','Positive feedback'],
-    ['fbImprove','Areas for improvement'],['fbComms','Communication changes'],
-    ['vision','Company vision'],['empSuccess','Employee success'],
-    ['qtrGoals','Quarterly goals']
-  ];
-
-  // Remove old injected print vals
-  document.querySelectorAll('.pdf-val').forEach(function(e){e.remove();});
-
-  fields.forEach(function(pair) {
-    var el = document.getElementById(pair[0]);
-    if (!el) return;
-    var v = el.value.trim();
-    if (!v) return;
-    var span = document.createElement('div');
-    span.className = 'pdf-val';
-    span.textContent = v;
-    el.parentNode.insertBefore(span, el.nextSibling);
-  });
-
-  // Responsibilities
-  var respVals = getRows('respList');
-  if (respVals.length) {
-    var rList = document.getElementById('respList');
-    var d = document.createElement('div');
-    d.className = 'pdf-val';
-    d.innerHTML = respVals.map(function(r){return '· '+esc(r);}).join('<br>');
-    rList.parentNode.insertBefore(d, rList.nextSibling);
-  }
-
-  // Metrics
-  var metVals = getRows('metricList');
-  if (metVals.length) {
-    var mList = document.getElementById('metricList');
-    var dm = document.createElement('div');
-    dm.className = 'pdf-val';
-    dm.innerHTML = metVals.map(function(m){return '· '+esc(m);}).join('<br>');
-    mList.parentNode.insertBefore(dm, mList.nextSibling);
-  }
-
-  // Values tags
-  if (S.values && S.values.length) {
-    var ta = document.getElementById('valueTagArea');
-    var dv = document.createElement('div');
-    dv.className = 'pdf-val';
-    dv.textContent = S.values.join(', ');
-    ta.parentNode.insertBefore(dv, ta.nextSibling);
-  }
-
-  // Make all screens visible for print
-  document.querySelectorAll('.screen').forEach(function(s){
-    if (s.id === 's-team' || s.id === 's-preintro') s.classList.remove('active');
-    else s.classList.add('active');
-  });
-
-  // Set document title to employee name for PDF filename
-  var name = document.getElementById('empName').value || 'Evaluation';
-  var origTitle = document.title;
-  document.title = 'Performance Evaluation · ' + name;
-
-  window.print();
-
-  // Restore after print dialog closes
-  setTimeout(function(){
-    document.title = origTitle;
-    document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('active');});
-    document.getElementById('s4').classList.add('active');
-    document.querySelectorAll('.pdf-val').forEach(function(e){e.remove();});
-  }, 1000);
+function ratingWord(n) {
+  n = Number(n);
+  if (n === 2) return 'Consistently meets';
+  if (n === 1) return 'Inconsistently';
+  if (n === 0) return 'Does not meet';
+  return '';
 }
+
+function proseBlock(text) {
+  var t = String(text || '').trim();
+  if (!t) return '';
+  return '<p class="prose">' + esc(t) + '</p>';
+}
+
+function lineItems(text) {
+  return String(text || '').split(/\n+/).map(function(s){
+    return s.trim().replace(/^(?:[-*•·]|\d+[.)])\s*/, '');
+  }).filter(Boolean);
+}
+
+function wordsDate(raw) {
+  var s = String(raw || '').trim();
+  var iso = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  var us = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  var d = iso ? new Date(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3])) : us ? new Date(Number(us[3]), Number(us[1]) - 1, Number(us[2])) : null;
+  if (!d || isNaN(d.getTime())) return s;
+  return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+}
+function formatSignDate(iso) {
+  return wordsDate(iso);
+}
+
+function reportSection(title, inner) {
+  if (!inner) return '';
+  return '<section class="block"><h2>' + esc(title) + '</h2>' + inner + '</section>';
+}
+
+function youQuestions(prefix, emp) {
+  if (prefix === 'cv') return CV_YOU.slice();
+  if (prefix === 'pf') return PF_YOU.slice();
+  if (prefix === 'vv') {
+    return ((emp.state && emp.state.values) || []).map(function (v) { return String(v || '').trim(); }).filter(Boolean).map(function (v) {
+      return 'Do you show ' + v + ' in how you work?';
+    });
+  }
+  var resps = ((emp.rows && emp.rows.respList) || []).map(function (r) { return String(r || '').trim(); }).filter(Boolean);
+  var qs = resps.map(function (r) { return 'Do you consistently meet this responsibility: ' + r + '?'; });
+  ((emp.state && emp.state.customQs) || []).forEach(function (q) {
+    var text = String(q || '').trim();
+    if (text && text !== PLACEHOLDER_Q) qs.push(text);
+  });
+  return qs;
+}
+function questionTable(title, prefix, questions, answers) {
+  if (!questions.length) return '';
+  var rows = questions.map(function(q, i){
+    var word = ratingWord(answers[prefix + '_' + i]);
+    return '<tr><td>' + esc(q) + '</td><td>' + esc(word || 'Not scored') + '</td></tr>';
+  }).join('');
+  return reportSection(title, '<table class="qtable"><thead><tr><th>Question</th><th>Rating</th></tr></thead><tbody>' + rows + '</tbody></table>');
+}
+
+function signField(label, value, full) {
+  return '<div class="' + (full ? 'full ' : '') + 'sign"><div class="line">' + esc(value || '') + '</div><span>' + esc(label) + '</span></div>';
+}
+
+function letterhead(subtitle) {
+  var bar = document.querySelector('.sc-company input');
+  var typed = bar ? bar.value.trim() : '';
+  var stored = String(DB.companyName || '').trim();
+  var name = typed;
+  var logo = String(DB.companyLogo || '');
+  if (typed && stored && typed.toLowerCase() !== stored.toLowerCase()) logo = '';
+  var img = logo.indexOf('data:image/') === 0 ? '<img src="' + logo + '" alt="">' : '';
+  return '<header class="letter">' + img + '<div>' + (name ? '<strong>' + esc(name) + '</strong>' : '') + '<div class="meta">' + esc(subtitle) + '</div></div></header>';
+}
+
+function liveQuestions(prefix, emp) {
+  if (prefix === 'cv') return CV_QS.slice();
+  if (prefix === 'pf') return PF_QS.slice();
+  if (prefix === 'vv') {
+    return ((emp.state && emp.state.values) || []).map(function(v){ return String(v || '').trim(); }).filter(Boolean).map(function(v){
+      return 'Does the employee show ' + v + ' in how they work?';
+    });
+  }
+  var resps = ((emp.rows && emp.rows.respList) || []).map(function(r){ return String(r || '').trim(); }).filter(Boolean);
+  var qs = resps.map(function(r){ return 'Does the employee consistently meet the responsibility: ' + r + '?'; });
+  ((emp.state && emp.state.customQs) || []).forEach(function(q){
+    var text = String(q || '').trim();
+    if (text && text !== PLACEHOLDER_Q) qs.push(text);
+  });
+  return qs;
+}
+
+function reportFor(emp, mode) {
+  var f = emp.fields || {};
+  var manager = mode === 'manager';
+  var name = String(f.empName || '').trim() || 'Employee';
+  var bits = [f.jobTitle, f.dept, f.reviewPeriod].map(function(v){ return String(v || '').trim(); }).filter(Boolean);
+  if (manager && wordsDate(f.evalDate)) bits.push(wordsDate(f.evalDate));
+  var html = '<article class="report">';
+  html += letterhead(manager ? 'Manager copy' : 'Employee copy');
+  html += '<h1>' + esc(name) + '</h1>';
+  if (!manager) bits.push('Review date: ' + (wordsDate(f.evalDate) || wordsDate(new Date().getFullYear() + '-' + String(new Date().getMonth() + 1).padStart(2, '0') + '-' + String(new Date().getDate()).padStart(2, '0'))));
+  if (bits.length) html += '<p class="meta">' + esc(bits.join(' · ')) + '</p>';
+  if (String(f.reportsTo || '').trim() || String(f.startDate || '').trim()) {
+    html += '<p class="meta">' + esc(['Reports to ' + (f.reportsTo || ''), f.startDate ? 'Started ' + wordsDate(f.startDate) : ''].filter(function(v){ return v && v !== 'Reports to '; }).join(' · ')) + '</p>';
+  }
+  var purpose = String(f.rolePurpose || '').trim();
+  var resps = ((emp.rows && emp.rows.respList) || []).map(function(r){ return String(r || '').trim(); }).filter(Boolean);
+  var roleInner = '';
+  if (purpose) roleInner += proseBlock(purpose);
+  if (resps.length) roleInner += '<ul>' + resps.map(function(r){ return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>';
+  html += reportSection('Role', roleInner);
+  var answers = (emp.state && emp.state.evalState) || {};
+  function asked(prefix) {
+    return manager ? liveQuestions(prefix, emp) : youQuestions(prefix, emp);
+  }
+  function fitSentence(answer, yesText, noText) {
+    var a = String(answer || '').trim().toLowerCase();
+    if (a === 'yes' || a === 'y') return yesText;
+    if (a === 'no' || a === 'n') return noText;
+    return 'This is not answered yet.';
+  }
+  html += questionTable('Core values', 'cv', asked('cv'), answers);
+  html += questionTable('Added values', 'vv', asked('vv'), answers);
+  html += questionTable('Basic performance', 'pf', asked('pf'), answers);
+  html += questionTable('Role', 'rs', asked('rs'), answers);
+  var gwc = (emp.state && emp.state.gwc) || {};
+  if (gwc.g || gwc.w || gwc.c) {
+    var fit = '<ul>';
+    fit += '<li>Understands the role: ' + esc(gwc.g || 'Not answered') + '. ' + fitSentence(gwc.g, manager ? 'They understand the job and how it fits the work.' : 'You understand the job and how it fits the work.', manager ? 'They do not understand the job well enough yet.' : 'You do not understand the job well enough yet.') + '</li>';
+    fit += '<li>Wants the role: ' + esc(gwc.w || 'Not answered') + '. ' + fitSentence(gwc.w, manager ? 'They want this work.' : 'You want this work.', manager ? 'They do not want this work.' : 'You do not want this work.') + '</li>';
+    fit += '<li>' + (manager
+      ? 'Has the capacity: ' + esc(gwc.c || 'Not answered') + '. ' + fitSentence(gwc.c, 'They have the skill and the time for the work.', 'They do not have the skill or the time for the work.')
+      : (String(gwc.c || '').toLowerCase() === 'no'
+        ? 'Capacity: an area we will work on together. We will agree on the support and time you need.'
+        : 'Has the capacity: ' + esc(gwc.c || 'Not answered') + '. ' + fitSentence(gwc.c, 'You have the skill and the time for the work.', 'You do not have the skill or the time for the work.'))) + '</li>';
+    fit += '</ul>';
+    html += reportSection('Role fit', fit);
+  }
+  if (manager) {
+    var pay = payMath(f.payType, f.currentPay, f.hoursWeek, f.weeksYear);
+    var entered = Number(f.currentPay) > 0 || Number(f.mktLow) > 0 || Number(f.mktHigh) > 0 || Number(f.raiseAmt) > 0;
+    if (entered) {
+      var payRows = '';
+      if (Number(f.currentPay) > 0) {
+        payRows += '<tr><td>' + (pay.isHourly ? 'Hourly rate' : 'Annual salary') + '</td><td>$' + esc(fmt(Number(f.currentPay))) + (pay.isHourly ? ' per hour' : ' per year') + '</td></tr>';
+        if (pay.isHourly) payRows += '<tr><td>Hours and weeks</td><td>' + esc(String(pay.hours)) + ' hours a week, ' + esc(String(pay.weeks)) + ' weeks a year</td></tr>';
+        payRows += '<tr><td>Monthly</td><td>$' + esc(fmt(pay.monthly)) + '</td></tr>';
+        payRows += '<tr><td>Annual</td><td>$' + esc(fmt(pay.annual)) + '</td></tr>';
+      }
+      if (Number(f.mktLow) > 0 || Number(f.mktHigh) > 0) payRows += '<tr><td>Market range</td><td>$' + esc(fmt(Number(f.mktLow) || 0)) + ' to $' + esc(fmt(Number(f.mktHigh) || 0)) + ' a year</td></tr>';
+      if (Number(f.raiseAmt) > 0) payRows += '<tr><td>Requested raise</td><td>$' + esc(fmt(Number(f.raiseAmt))) + ' a year</td></tr>';
+      if (String(f.yearsRole || '').trim()) payRows += '<tr><td>Years in role</td><td>' + esc(String(f.yearsRole)) + '</td></tr>';
+      html += reportSection('Pay', '<table><tbody>' + payRows + '</tbody></table>');
+    }
+    if (String(emp.analysis || '').trim()) html += reportSection('Analysis', proseBlock(emp.analysis));
+  }
+  var shared = proseBlock(f.fbShared);
+  var privateNotes = proseBlock(f.fbPrivate);
+  if (!manager && proseBlock(f.vision)) html += reportSection('Company vision', proseBlock(f.vision));
+  if (!manager && proseBlock(f.empSuccess)) html += reportSection('What success looks like', proseBlock(f.empSuccess));
+  if (shared) html += reportSection(manager ? 'Shared with the employee' : 'Manager comments', shared);
+  if (manager && privateNotes) html += reportSection('Private manager notes', privateNotes);
+  [['fbGeneral','General feedback'],['fbPositive','What is going well'],['fbImprove','What to work on'],['fbComms','How you will work together'],['vision','Company direction'],['empSuccess','What success looks like']].forEach(function(pair){
+    if (!manager) return;
+    var body = proseBlock(f[pair[0]]);
+    if (body) html += reportSection(pair[1], body);
+  });
+  var goals = lineItems(f.qtrGoals);
+  if (goals.length) html += reportSection('Goals', '<ul>' + goals.map(function(line){ return '<li>' + esc(line) + '</li>'; }).join('') + '</ul>');
+  var metrics = ((emp.rows && emp.rows.metricList) || []).map(function(r){ return String(r || '').trim(); }).filter(Boolean);
+  if (metrics.length) html += reportSection('Weekly metrics', '<ul>' + metrics.map(function(m){ return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>');
+  var sign = '';
+  if (String(f.signEmpComments || '').trim()) sign += proseBlock(f.signEmpComments);
+  sign += '<div class="siggrid">';
+  sign += signField('Employee name', String(f.signEmployee || f.empName || '').trim(), true);
+  sign += signField('Employee signature', '', false);
+  sign += signField('Date', formatSignDate(f.signDate), false);
+  sign += signField('Manager name', String(f.signManager || '').trim(), false);
+  sign += signField('Manager signature', '', false);
+  sign += '</div>';
+  html += reportSection('Sign-off', sign) + '</article>';
+  return html;
+}
+
+function teamReport() {
+  var session = activeSession();
+  var people = (session && session.employees) || [];
+  var html = '<article class="report">';
+  html += letterhead('Team summary');
+  html += '<h1>' + esc((session && session.name) || 'Team review') + '</h1>';
+  html += '<table class="team"><thead><tr><th>Name</th><th class="role">Role</th><th>Overall</th><th>Shared note</th></tr></thead><tbody>';
+  var shown = 0;
+  people.forEach(function(emp){
+    var f = emp.fields || {};
+    if (!String(f.empName || '').trim() && !String(f.jobTitle || '').trim() && !hasAnyScore(emp)) return;
+    shown++;
+    var score = scoreSummary(emp);
+    var note = String(f.fbShared || '').trim();
+    html += '<tr><td>' + esc(displayName(emp)) + '</td><td class="role">' + esc(String(f.jobTitle || '').trim()) + '</td><td>' + esc(score.text) + '</td><td class="note">' + esc(note || '-') + '</td></tr>';
+  });
+    if (!shown) html += '<tr><td colspan="4">No employees are on this review yet.</td></tr>';
+  html += '</tbody></table></article>';
+  return html;
+}
+
+function showCopyPreview(mode) {
+  persistNow();
+  captureCurrent();
+  var host = document.getElementById('copyPreview');
+  if (!host) return;
+  if (mode === 'team') host.innerHTML = teamReport();
+  else {
+    var emp = employeeById(formLoadedFor) || (activeSession() && activeSession().employees[0]);
+    if (!emp) return;
+    host.innerHTML = reportFor(emp, mode === 'employee' ? 'employee' : 'manager');
+  }
+  if (host.scrollIntoView) host.scrollIntoView({ block: 'start' });
+}
+function printReport(mode) {
+  persistNow();
+  var mount = document.getElementById('evalPrint');
+  if (!mount) return;
+  var title = 'Performance review';
+  if (mode === 'team') {
+    mount.innerHTML = teamReport();
+    title = ((activeSession() && activeSession().name) || 'Team') + ' summary';
+  } else {
+    captureCurrent();
+    var emp = employeeById(formLoadedFor) || (activeSession() && activeSession().employees[0]);
+    if (!emp) return;
+    mount.innerHTML = reportFor(emp, mode === 'employee' ? 'employee' : 'manager');
+    var who = String((emp.fields && emp.fields.empName) || '').trim() || 'Employee';
+    title = (mode === 'employee' ? 'Employee review, ' : 'Manager review, ') + who;
+  }
+  var orig = document.title;
+  document.title = title;
+  window.print();
+  setTimeout(function(){ document.title = orig; }, 1000);
+}
+
+function exportPDF() { printReport('manager'); }
 
 /* Saved team reviews. One browser holds several named reviews.
    Each review holds many employees. The form on screen is one person at a time. */
 var saveTimer = null;
 var xlsxPromise = null;
 var STORE_KEY = 'structure.performanceEval.v1';
-var DB = { version: 1, activeSessionId: null, view: 'intro', sessions: [] };
-var FIELD_IDS = ['empName','jobTitle','dept','reportsTo','startDate','reviewPeriod','evalDate','rolePurpose','payType','currentPay','hoursWeek','weeksYear','mktLow','mktHigh','raiseAmt','yearsRole','fbGeneral','fbPositive','fbImprove','fbComms','vision','empSuccess','qtrGoals'];
+var DB = { version: 1, activeSessionId: null, view: 'intro', sessions: [], companyName: '', companyLogo: '' };
+var FIELD_IDS = ['empName','jobTitle','dept','reportsTo','startDate','reviewPeriod','evalDate','rolePurpose','payType','currentPay','hoursWeek','weeksYear','mktLow','mktHigh','raiseAmt','yearsRole','fbShared','fbPrivate','fbGeneral','fbPositive','fbImprove','fbComms','vision','empSuccess','qtrGoals','signEmployee','signDate','signEmpComments','signManager'];
 
 function uid(prefix) {
   return prefix + '_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
@@ -2226,6 +2583,8 @@ function loadDB() {
     });
     DB = data;
     if (!DB.view) DB.view = 'intro';
+    if (typeof DB.companyName !== 'string') DB.companyName = '';
+    if (typeof DB.companyLogo !== 'string') DB.companyLogo = '';
     DB.version = 1;
   } catch (e) {}
 }
@@ -2240,9 +2599,12 @@ function setSavePill(text, kind) {
     : 'Saved on this browser';
 }
 
+var persisting = false;
+var saveDirty = false;
+
 function scheduleSave() {
   if (loading) return;
-  setSavePill('Saving…', 'saving');
+  if (persisting) { saveDirty = true; return; }
   clearTimeout(saveTimer);
   saveTimer = setTimeout(persistNow, 400);
 }
@@ -2251,12 +2613,15 @@ function persistNow() {
   if (loading) return;
   clearTimeout(saveTimer);
   saveTimer = null;
+  if (persisting) { saveDirty = true; return; }
+  persisting = true;
+  saveDirty = false;
   captureCurrent();
+  var failed = false;
   try {
     localStorage.setItem(STORE_KEY, JSON.stringify(DB));
-    setSavePill('Saved', 'saved');
   } catch (e) {
-    setSavePill('Not saved in this browser', 'error');
+    failed = true;
   }
   updateTeamBar();
   if (DB.view === 'team') {
@@ -2264,6 +2629,13 @@ function persistNow() {
     if (!typingRoster) renderTeam();
   }
   renderSavedHome();
+  persisting = false;
+  if (saveDirty) {
+    saveDirty = false;
+    scheduleSave();
+    return;
+  }
+  setSavePill(failed ? 'Not saved in this browser' : 'Saved', failed ? 'error' : 'saved');
 }
 
 function getRawRows(listId) {
@@ -2391,11 +2763,6 @@ function blankEmployee(partial, seed) {
   fields.payType = 'salary';
   fields.hoursWeek = '40';
   fields.weeksYear = '52';
-  if (seed && seed.fields) {
-    ['reportsTo','reviewPeriod','evalDate'].forEach(function(k){
-      if (seed.fields[k]) fields[k] = seed.fields[k];
-    });
-  }
   var pf = partial.fields || {};
   Object.keys(pf).forEach(function(k){ if (pf[k]) fields[k] = pf[k]; });
   return normalizeEmployee({
@@ -2422,7 +2789,16 @@ function createSession(name, silent) {
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
     activeEmployeeId: null,
-    employees: []
+    employees: [],
+    companyId: (function () {
+      var saved = window.StructureCompany && StructureCompany.recallCompany && StructureCompany.recallCompany();
+      return saved && saved.company && saved.company.id || '';
+    })(),
+    companyName: (function () {
+      var saved = window.StructureCompany && StructureCompany.recallCompany && StructureCompany.recallCompany();
+      var c = saved && saved.company;
+      return c && (c.name || c.legalName) || '';
+    })()
   };
   var emp = blankEmployee();
   session.employees.push(emp);
@@ -2436,7 +2812,7 @@ function createSession(name, silent) {
 
 function hasNarrative(emp) {
   var f = emp.fields || {};
-  var keys = ['rolePurpose','currentPay','mktLow','mktHigh','raiseAmt','yearsRole','fbGeneral','fbPositive','fbImprove','fbComms','vision','empSuccess','qtrGoals'];
+  var keys = ['rolePurpose','currentPay','mktLow','mktHigh','raiseAmt','yearsRole','fbShared','fbPrivate','fbGeneral','fbPositive','fbImprove','fbComms','vision','empSuccess','qtrGoals'];
   for (var i = 0; i < keys.length; i++) if (String(f[keys[i]] || '').trim()) return true;
   var rows = emp.rows || {};
   if ((rows.respList || []).some(function(r){ return String(r).trim(); })) return true;
@@ -2513,9 +2889,20 @@ function scoreSummary(emp) {
     return vals.reduce(function(a, b){ return a + b; }, 0) / vals.length;
   }
   var resps = ((emp.rows && emp.rows.respList) || []).filter(function(r){ return String(r).trim(); }).length;
-  var custom = (emp.state && emp.state.customQs) ? emp.state.customQs.length : 0;
-  var parts = [avg('cv', CV_QS.length), avg('pf', PF_QS.length), avg('rs', Math.max(resps + custom, 1))].filter(function(x){ return x !== null; });
+  var custom = ((emp.state && emp.state.customQs) || []).filter(function(q){
+    var text = String(q || '').trim();
+    return text && text !== PLACEHOLDER_Q;
+  }).length;
+  var values = ((emp.state && emp.state.values) || []).filter(function(v){ return String(v).trim(); }).length;
+  var parts = [avg('cv', CV_QS.length), avg('pf', PF_QS.length)];
+  if (resps + custom) parts.push(avg('rs', resps + custom));
+  if (values) parts.push(avg('vv', values));
+  parts = parts.filter(function(x){ return x !== null; });
   var ov = parts.length ? parts.reduce(function(a, b){ return a + b; }, 0) / parts.length : null;
+  var g = (emp.state && emp.state.gwc) || {};
+  var nos = [g.g, g.w, g.c].filter(function (x) { return String(x || '').toLowerCase() === 'no'; }).length;
+  if (nos >= 2) ov = 0;
+  else if (nos === 1 && ov !== null && ov >= 1.6) ov = 1;
   return scoreLabel(ov);
 }
 
@@ -2634,12 +3021,25 @@ function renameSessionLive(name) {
   scheduleSave();
 }
 
+function loadedCompanyRecord() {
+  try {
+    var saved = window.StructureCompany && StructureCompany.recallCompany && StructureCompany.recallCompany();
+    return saved && saved.company || null;
+  } catch (e) { return null; }
+}
+function sessionMatchesCompany(session) {
+  var company = loadedCompanyRecord();
+  if (!company || !company.id || !session) return false;
+  if (session.companyId) return session.companyId === company.id;
+  var name = company.name || company.legalName || '';
+  return !!(session.companyName && name && session.companyName === name);
+}
 function renderSavedHome() {
   var card = document.getElementById('savedHome');
   var list = document.getElementById('savedHomeList');
   if (!card || !list) return;
   list.innerHTML = '';
-  var sessions = DB.sessions.slice().sort(function(a, b){
+  var sessions = DB.sessions.filter(sessionMatchesCompany).sort(function(a, b){
     return String(b.updatedAt || '').localeCompare(String(a.updatedAt || ''));
   });
   if (!sessions.length) { card.style.display = 'none'; return; }
@@ -2651,7 +3051,7 @@ function renderSavedHome() {
     var strong = document.createElement('strong');
     strong.textContent = String(s.name || '').trim() || 'Untitled review';
     var span = document.createElement('span');
-    span.textContent = progressPhrase(s) + ' · ' + savedWhen(s.updatedAt);
+    span.textContent = (s.companyName ? s.companyName + ' · ' : '') + progressPhrase(s) + ' · ' + savedWhen(s.updatedAt);
     btn.appendChild(strong);
     btn.appendChild(span);
     btn.onclick = function(){ resumeSession(s.id); };
@@ -2722,6 +3122,14 @@ function renderTeam() {
       meta.textContent = (where ? where + ' · ' : '') + status.label + stepBit;
       main.appendChild(nameField);
       main.appendChild(meta);
+      if (emp.plan90 && (emp.plan90.decision || (emp.plan90.ratings && emp.plan90.ratings.d90))) {
+        var planNote = document.createElement('div');
+        planNote.className = 'person-meta';
+        var decisionLabel = { pass: 'Pass', extend: 'Extend', part: 'Part ways' }[emp.plan90.decision] || 'No 90-day decision yet';
+        var overall = emp.plan90.ratings && emp.plan90.ratings.d90 && emp.plan90.ratings.d90.overall;
+        planNote.textContent = 'From the 30/60/90 plan: ' + decisionLabel + (overall ? ' · 90-day overall ' + overall : '');
+        main.appendChild(planNote);
+      }
       var actions = document.createElement('div');
       actions.className = 'person-actions';
       var pill = document.createElement('span');
@@ -2760,7 +3168,7 @@ function renderCompare() {
   session.employees.forEach(function(emp){
     var score = scoreSummary(emp);
     var gwc = gwcSummary(emp);
-    if (score.text === '—' && gwc === 'GWC not answered') return;
+    if (score.text === 'n/a' && gwc === 'GWC not answered') return;
     any = true;
     var row = document.createElement('div');
     row.className = 'compare-row';
@@ -2786,7 +3194,7 @@ function renderOtherSessions() {
   var host = document.getElementById('otherSessions');
   if (!host) return;
   host.innerHTML = '';
-  var others = DB.sessions.filter(function(s){ return s.id !== DB.activeSessionId; });
+  var others = DB.sessions.filter(function(s){ return s.id !== DB.activeSessionId && sessionMatchesCompany(s); });
   if (!others.length) return;
   others.sort(function(a, b){ return String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')); });
   var title = document.createElement('div');
@@ -2801,7 +3209,7 @@ function renderOtherSessions() {
     var strong = document.createElement('strong');
     strong.textContent = String(s.name || '').trim() || 'Untitled review';
     var span = document.createElement('span');
-    span.textContent = progressPhrase(s) + ' · ' + savedWhen(s.updatedAt);
+    span.textContent = (s.companyName ? s.companyName + ' · ' : '') + progressPhrase(s) + ' · ' + savedWhen(s.updatedAt);
     btn.appendChild(strong);
     btn.appendChild(span);
     btn.onclick = function(){ resumeSession(s.id); };
@@ -2875,6 +3283,9 @@ function continueNextUp() {
 }
 
 function resumeSession(id) {
+  var chosen = null;
+  DB.sessions.forEach(function (s) { if (s.id === id) chosen = s; });
+  if (!sessionMatchesCompany(chosen)) return;
   if (!loading) captureCurrent();
   DB.activeSessionId = id;
   formLoadedFor = null;
@@ -2984,7 +3395,7 @@ function onSessionFile(input) {
       showTeam();
       persistNow();
     } catch (err) {
-      setFileMsg('That file isn\'t a review this page can open. Use a file you downloaded from here.');
+      setFileMsg('That file is not a review. Open a company file or an owner pack from the bar at the top. Use this button for a review you downloaded from here.');
     }
   };
   reader.readAsText(file);
@@ -3211,6 +3622,121 @@ window.addEventListener('pagehide', function(){ if (!loading) persistNow(); });
 document.addEventListener('visibilitychange', function(){
   if (document.visibilityState === 'hidden' && !loading) persistNow();
 });
+
+function attachPlan90(company) {
+  var book = company && company.tools && company.tools.plan90 && company.tools.plan90.people;
+  var session = activeSession();
+  if (!book || !session) return;
+  session.employees.forEach(function (emp) {
+    var key = String((emp.fields && emp.fields.empName) || '').trim().toLowerCase();
+    if (book[key]) emp.plan90 = book[key];
+  });
+}
+
+function rememberCompany(company) {
+  company = company || (window.StructureCompany && StructureCompany.branding && StructureCompany.branding()) || {};
+  var name = String(company.legalName || company.name || '').trim();
+  var logo = String(company.logo || '');
+  if (name === DB.companyName && logo === DB.companyLogo) return;
+  DB.companyName = name;
+  DB.companyLogo = logo.indexOf('data:image/') === 0 ? logo : '';
+  if (!loading) scheduleSave();
+}
+
+if (window.StructureCompany) {
+  var companyApi = StructureCompany.mount({
+    tool: 'performance',
+    title: 'Performance Evaluation',
+    onBrand: rememberCompany,
+    useLabel: 'Add to this review',
+    choices: function (company) {
+      var count = (company.roster || []).filter(function (row) { return row.name; }).length;
+      if (!count) return [];
+      return [{ id: 'roster', label: count === 1 ? '1 person from the company file' : count + ' people from the company file' }];
+    },
+    onNew: function () {
+      loading = true;
+      DB.activeSessionId = null;
+      DB.companyName = '';
+      DB.companyLogo = '';
+      showIntro();
+      loading = false;
+      scheduleSave();
+    },
+    onFile: function (company) {
+      var id = company && company.company && company.company.id;
+      var session = activeSession();
+      if (session && id) {
+        var openedName = company.company && (company.company.name || company.company.legalName) || '';
+        var otherCompany = session.companyId && session.companyId !== id;
+        var otherName = !session.companyId && session.companyName && openedName && session.companyName !== openedName;
+        if (otherCompany || otherName) {
+          DB.activeSessionId = null;
+          showIntro();
+        } else if (!session.companyId) session.companyId = id;
+      }
+      attachPlan90(company);
+      if (activeSession()) showTeam();
+    },
+    onUse: function (company) {
+      var result = addPeople((company.roster || []).map(function (row) {
+        return { name: row.name, role: row.role, dept: row.department };
+      }));
+      var session = activeSession();
+      if (session) {
+        session.employees.forEach(function (emp) {
+          var name = String((emp.fields && emp.fields.empName) || '').trim().toLowerCase();
+          (company.roster || []).forEach(function (row) {
+            if (row.name && row.name.trim().toLowerCase() === name) emp.companyPersonId = row.id;
+          });
+        });
+      }
+      attachPlan90(company);
+      showTeam();
+      var added = result.added === 1 ? 'Added 1 person.' : 'Added ' + result.added + ' people.';
+      if (result.skipped) added += ' ' + result.skipped + ' already on this review were left as they are.';
+      setImportMsg(added);
+    },
+    rosterFromTool: function () {
+      if (!loading) captureCurrent();
+      var session = activeSession();
+      if (!session) return [];
+      return session.employees.map(function (emp) {
+        return {
+          id: emp.companyPersonId || '',
+          name: (emp.fields && emp.fields.empName) || '',
+          role: (emp.fields && emp.fields.jobTitle) || '',
+          department: (emp.fields && emp.fields.dept) || ''
+        };
+      });
+    },
+    toolData: function () {
+      if (!loading) captureCurrent();
+      var session = activeSession();
+      var people = {};
+      if (session) {
+        session.employees.forEach(function (emp) {
+          var name = String((emp.fields && emp.fields.empName) || '').trim();
+          if (!name) return;
+          var plan = emp.plan90 || null;
+          people[name.toLowerCase()] = {
+            name: name,
+            role: (emp.fields && emp.fields.jobTitle) || '',
+            score: scoreSummary(emp),
+            gwc: gwcSummary(emp),
+            planDecision: plan && plan.decision ? plan.decision : '',
+            planOverall: plan && plan.ratings && plan.ratings.d90 ? plan.ratings.d90.overall || '' : ''
+          };
+        });
+      }
+      return { reviewName: session ? (session.name || '') : '', people: people };
+    }
+  });
+  var companyNameInput = document.querySelector('.sc-company input');
+  if (companyNameInput) companyNameInput.addEventListener('input', function () {
+    rememberCompany({ name: companyNameInput.value, legalName: (StructureCompany.branding() || {}).legalName || '', logo: (StructureCompany.branding() || {}).logo || '' });
+  });
+}
 </script>
 </body>
 </html>
