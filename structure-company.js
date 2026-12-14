@@ -1,5 +1,5 @@
-/* Shared company file for the structure tools.
-   Twin file: this copy must stay identical in structure-internal-tools and pivotyestools.
+/* Company file for the performance evaluation freebie.
+   This copy keeps one company: it does not switch companies or start a new one.
    Library version: 2026-12-04.4
    A browser opens and saves a JSON file. Nothing is uploaded.
    The owner pack and the team assessment are read here.
@@ -979,26 +979,12 @@
     var msg = sub.querySelector('.sc-msg');
     var pick = sub.querySelector('select');
     var useBtn = sub.querySelector('.sc-btn');
-    var saveNow = document.createElement('button');
-    saveNow.type = 'button';
-    saveNow.className = 'sc-btn primary';
-    saveNow.textContent = 'Save company file';
-    saveNow.hidden = true;
-    sub.insertBefore(saveNow, sub.querySelector('.sc-pick'));
-
-    var loadedRow = document.createElement('div');
-    loadedRow.className = 'sc-loaded-row';
-    loadedRow.innerHTML = '<span data-sc="loaded"></span><button type="button" class="sc-btn" data-sc="switch">Switch</button><button type="button" class="sc-btn" data-sc="new">Start a new company</button>';
     var sticky = document.createElement('div');
     sticky.className = 'sc-sticky';
     sticky.appendChild(bar);
-    sticky.appendChild(loadedRow);
     sticky.appendChild(brand);
     sticky.appendChild(sub);
     document.body.insertBefore(sticky, document.body.firstChild);
-    var switchBtn = loadedRow.querySelector('[data-sc="switch"]');
-    var newBtn = loadedRow.querySelector('[data-sc="new"]');
-    var confirmingNew = false;
 
     function paintBrand() {
       activeCompany = state.company;
@@ -1015,13 +1001,6 @@
         img.hidden = true;
       }
       paintPrintLetterhead();
-      paintLoaded();
-    }
-
-    function paintLoaded() {
-      var el = loadedRow.querySelector('[data-sc="loaded"]');
-      if (!el) return;
-      el.textContent = state.company.name ? ('Loaded ' + state.company.name + '.') : 'No company loaded.';
     }
 
     function paintPrintLetterhead() {
@@ -1097,34 +1076,23 @@
       state.company.name = nameInput.value.trim();
       activeCompany = state.company;
       paintPrintLetterhead();
-      paintLoaded();
     });
-    switchBtn.addEventListener('click', function () {
-      confirmingNew = false;
-      saveNow.hidden = true;
-      newBtn.textContent = 'Start a new company';
-      fileInput.click();
-    });
-    newBtn.addEventListener('click', function () {
-      if (!confirmingNew) {
-        confirmingNew = true;
-        newBtn.textContent = 'Unload this company';
-        saveNow.hidden = false;
-        setMessage('This unloads the company on this screen and clears the form you are in. Saved reviews, assessments, candidates, and maps stay in this browser.');
-        return;
-      }
-      saveNow.hidden = true;
-      confirmingNew = false;
-      newBtn.textContent = 'Start a new company';
-      var previous = state;
-      state = blank();
-      forgetCompany();
-      nameInput.value = '';
-      paintBrand();
-      setMessage('Unloaded the company. Saved reviews stay in this browser.');
-      renderPick();
-      if (typeof options.onNew === 'function') options.onNew(state, previous);
-    });
+
+    function establishedCompanyName() {
+      var name = text(state.company && (state.company.name || state.company.legalName));
+      if (name) return name;
+      var saved = recallCompany();
+      return text(saved && saved.company && (saved.company.name || saved.company.legalName));
+    }
+
+    function sameSavedCompany(parsed) {
+      var incoming = parsed && parsed.company && parsed.company.company;
+      var incomingId = text(incoming && incoming.id);
+      if (!incomingId) return false;
+      if (text(state.company && state.company.id) === incomingId) return true;
+      var saved = recallCompany();
+      return text(saved && saved.company && saved.company.id) === incomingId;
+    }
 
     openBtn.addEventListener('click', function () { fileInput.click(); });
     fileInput.addEventListener('change', function () {
@@ -1135,6 +1103,13 @@
       reader.onload = function () {
         try {
           var parsed = parse(String(reader.result || ''));
+          var incoming = parsed.company && parsed.company.company;
+          var incomingName = text(incoming && (incoming.name || incoming.legalName));
+          var currentName = establishedCompanyName();
+          if (!sameSavedCompany(parsed) && currentName && incomingName && norm(currentName) !== norm(incomingName)) {
+            setMessage('This page keeps one company. That file is for a different company, so it was not opened.');
+            return;
+          }
           state = applyIncoming(state, parsed);
           rememberCompany(state);
           nameInput.value = state.company.name || '';
@@ -1184,7 +1159,6 @@
       renderPick();
     }
     saveBtn.addEventListener('click', saveCompanyFile);
-    saveNow.addEventListener('click', saveCompanyFile);
 
     renderPick();
     paintBrand();
