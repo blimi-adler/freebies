@@ -3021,18 +3021,8 @@ function renameSessionLive(name) {
   scheduleSave();
 }
 
-function loadedCompanyRecord() {
-  try {
-    var saved = window.StructureCompany && StructureCompany.recallCompany && StructureCompany.recallCompany();
-    return saved && saved.company || null;
-  } catch (e) { return null; }
-}
 function sessionMatchesCompany(session) {
-  var company = loadedCompanyRecord();
-  if (!company || !company.id || !session) return false;
-  if (session.companyId) return session.companyId === company.id;
-  var name = company.name || company.legalName || '';
-  return !!(session.companyName && name && session.companyName === name);
+  return !!session;
 }
 function renderSavedHome() {
   var card = document.getElementById('savedHome');
@@ -3654,27 +3644,10 @@ if (window.StructureCompany) {
       if (!count) return [];
       return [{ id: 'roster', label: count === 1 ? '1 person from the company file' : count + ' people from the company file' }];
     },
-    onNew: function () {
-      loading = true;
-      DB.activeSessionId = null;
-      DB.companyName = '';
-      DB.companyLogo = '';
-      showIntro();
-      loading = false;
-      scheduleSave();
-    },
     onFile: function (company) {
       var id = company && company.company && company.company.id;
       var session = activeSession();
-      if (session && id) {
-        var openedName = company.company && (company.company.name || company.company.legalName) || '';
-        var otherCompany = session.companyId && session.companyId !== id;
-        var otherName = !session.companyId && session.companyName && openedName && session.companyName !== openedName;
-        if (otherCompany || otherName) {
-          DB.activeSessionId = null;
-          showIntro();
-        } else if (!session.companyId) session.companyId = id;
-      }
+      if (session && id && !session.companyId) session.companyId = id;
       attachPlan90(company);
       if (activeSession()) showTeam();
     },
