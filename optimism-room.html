@@ -59,6 +59,10 @@ a{color:inherit}
 .join dt{color:var(--soft);font-size:14px}
 .join dd{margin:0;font-weight:500;overflow-wrap:anywhere}
 .alt{display:inline-block;margin-top:14px;color:var(--soft);font-size:15px;background:none;border:0;padding:0;cursor:pointer;font-family:inherit;text-decoration:underline}
+.join h2,.join h3,.join h4{font-size:24px;margin:0 0 8px}
+.join p{color:var(--soft);margin-bottom:16px}
+.join input[type=text],.join input[type=email]{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-bottom:12px}
+.join button,.join input[type=submit]{width:100%;background:var(--red);color:#fff;border:0;border-radius:12px;padding:16px;font:inherit;font-size:18px;font-weight:500;cursor:pointer}
 footer{padding:24px 0 40px;color:var(--soft);font-size:14px}
 </style>
 </head>
@@ -124,50 +128,14 @@ footer{padding:24px 0 40px;color:var(--soft);font-size:14px}
 <section class="sec" id="join" style="border-bottom:0">
   <div class="wrap">
     <h2 style="margin-bottom:12px">Save your seat</h2>
-    <p style="color:var(--soft);margin-bottom:28px;max-width:50ch">First call is Monday, December 21. Add it to your calendar so the link is there every Monday and Wednesday.</p>
+    <p style="color:var(--soft);margin-bottom:28px;max-width:50ch">First call is Monday, December 21. Sign up and the Google Meet link, phone number and calendar link come to your inbox.</p>
     <div class="join">
-      <dl>
-        <div><dt>When</dt><dd>Mondays and Wednesdays, 8:00 to 8:30 PM ET</dd></div>
-        <div><dt>Google Meet</dt><dd><a href="https://meet.google.com/ozo-fxhd-wcw" target="_blank" rel="noopener">meet.google.com/ozo-fxhd-wcw</a></dd></div>
-        <div><dt>Join by phone</dt><dd>+1 513 970 0872, PIN 131 989 175#</dd></div>
-      </dl>
-      <a class="btn" id="gcal" href="#" target="_blank" rel="noopener">Add to Google Calendar</a><br>
-      <button class="alt" id="ics" type="button">Using Apple or Outlook? Add it here</button>
+      <script src="https://www.structurefirm.com/forms/2149813576/embed.js"></script>
     </div>
   </div>
 </section>
 
 <footer><div class="wrap">The Optimism Room with Blimi Adler. Based on Hard Optimism by Price Pritchett.</div></footer>
 
-<script>
-{
-  const title = "The Optimism Room with Blimi Adler";
-  const meet = "https://meet.google.com/ozo-fxhd-wcw";
-  const details = "A free 30 minute mindset call for women. We read Hard Optimism together and apply it with the 5 step formula.\n\nGoogle Meet: " + meet + "\nJoin by phone: +1 513 970 0872, PIN 131 989 175#";
-  const p = new URLSearchParams({
-    action: "TEMPLATE", text: title,
-    dates: "20261221T200000/20261221T203000",
-    ctz: "America/New_York",
-    recur: "RRULE:FREQ=WEEKLY;BYDAY=MO,WE",
-    details: details, location: meet
-  });
-  document.getElementById("gcal").href = "https://calendar.google.com/calendar/render?" + p.toString();
-
-  document.getElementById("ics").addEventListener("click", () => {
-    const esc = s => s.replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");
-    const ics = [
-      "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Blimi Adler//Optimism Room//EN","BEGIN:VEVENT",
-      "UID:optimism-room-20261221@blimiadler.com","DTSTAMP:20261215T000000Z",
-      "DTSTART;TZID=America/New_York:20261221T200000","DTEND;TZID=America/New_York:20261221T203000",
-      "RRULE:FREQ=WEEKLY;BYDAY=MO,WE","SUMMARY:" + esc(title),"LOCATION:" + meet,"URL:" + meet,
-      "DESCRIPTION:" + esc(details),"END:VEVENT","END:VCALENDAR"
-    ].join("\r\n");
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([ics], {type:"text/calendar"}));
-    a.download = "optimism-room.ics";
-    document.body.appendChild(a); a.click(); a.remove();
-  });
-}
-</script>
 </body>
 </html>
